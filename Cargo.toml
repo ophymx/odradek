@@ -15,7 +15,6 @@ repository = "https://github.com/ophymx/odradek"
 odradek-protocol = { path = "crates/odradek-protocol", version = "0.1.0" }
 odradek-client = { path = "crates/odradek-client", version = "0.1.0" }
 odradek-sasl = { path = "crates/odradek-sasl", version = "0.1.0" }
-odradek-web-core = { path = "crates/odradek-web-core", version = "0.1.0" }
 
 # external
 axum = { version = "0.8", features = ["ws"] }
